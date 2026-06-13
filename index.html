@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gully Cricket Scorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Start Match Screen -->
+    <div class="container" id="setupScreen">
+        <h1>🏏 Gully Cricket Scorer</h1>
+
+        <input type="text" id="team1" placeholder="Team 1 Name">
+
+        <input type="text" id="team2" placeholder="Team 2 Name">
+
+        <input type="number" id="overs" placeholder="Total Overs">
+
+        <select id="batting">
+            <option value="">Batting First Team</option>
+            <option value="team1">Team 1</option>
+            <option value="team2">Team 2</option>
+        </select>
+
+        <button onclick="startMatch()">Start Match</button>
+    </div>
+
+    <!-- Score Screen -->
+    <div class="score-container hidden" id="scoreScreen">
+
+        <h2 id="battingTeam">Team Name</h2>
+
+        <div class="score-box">
+            <h1 id="score">0/0</h1>
+            <h3>Overs: <span id="oversDisplay">0.0</span></h3>
+        </div>
+
+        <div class="target hidden" id="targetBox">
+            Target: <span id="target">0</span>
+        </div>
+
+        <div class="buttons">
+            <button onclick="addRuns(0)">0</button>
+            <button onclick="addRuns(1)">1</button>
+            <button onclick="addRuns(2)">2</button>
+            <button onclick="addRuns(3)">3</button>
+            <button onclick="addRuns(4)">4</button>
+            <button onclick="addRuns(6)">6</button>
+            <button onclick="wicket()">Wicket</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
