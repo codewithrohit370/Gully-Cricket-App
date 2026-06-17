@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gully Cricket Scorer</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Start Match Screen -->
@@ -48,6 +50,23 @@
             <button onclick="addRuns(3)">3</button>
             <button onclick="addRuns(4)">4</button>
             <button onclick="addRuns(6)">6</button>
+            <button onclick="wide()">Wide</button>
+            <button onclick="openNoBallModal()">No Ball</button>
+
+            <div id="noBallModal" class="modal hidden">
+                <div class="modal-box">
+                    <h3>No Ball + Runs</h3>
+
+                    <button onclick="addNoBall(0)">NB</button>
+                    <button onclick="addNoBall(1)">NB+1</button>
+                    <button onclick="addNoBall(2)">NB+2</button>
+                    <button onclick="addNoBall(3)">NB+3</button>
+                    <button onclick="addNoBall(4)">NB+4</button>
+                    <button onclick="addNoBall(6)">NB+6</button>
+
+                    <button onclick="closeNoBallModal()">Close</button>
+                </div>
+            </div>
             <button onclick="wicket()">Wicket</button>
         </div>
 
@@ -55,4 +74,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

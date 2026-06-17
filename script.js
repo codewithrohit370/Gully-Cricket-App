@@ -60,6 +60,39 @@ function addRuns(run) {
 
     checkInningsEnd();
 }
+function wide() {
+    runs += 1;
+    updateScore();
+
+    if (innings === 2 && runs > firstInningsScore) {
+        showWinner(battingSecond + " Won");
+    }
+}
+
+function openNoBallModal(){
+    document
+        .getElementById("noBallModal")
+        .classList.remove("hidden");
+}
+
+function closeNoBallModal(){
+    document
+        .getElementById("noBallModal")
+        .classList.add("hidden");
+}
+
+function addNoBall(batRuns){
+
+    runs += 1 + batRuns;
+
+    updateScore();
+
+    closeNoBallModal();
+
+    if (innings === 2 && runs > firstInningsScore) {
+        showWinner(battingSecond + " Won");
+    }
+}
 
 function wicket() {
 
